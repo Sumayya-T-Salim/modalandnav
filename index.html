@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+     <link rel="stylesheet" href="style.css">
+
+     <script src="https://kit.fontawesome.com/f8e1a90484.js" crossorigin="anonymous"></script>
+</head>
+<body>
+     <div class="nav">
+        <div class="home">
+            <h2>HOME</h2>
+        </div>
+        <ul class="list" id="items">
+            <li><a href="">Home</a></li>
+            <li><a href="">Collection</a></li>
+            <li><a href="">New Books</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">About</a></li>
+        </ul>
+        <div class="icon" id="menuicon">
+        <i class="fa-solid fa-bars"></i>
+        </div>
+     </div>
+      <button class="btn" id="butn">Click Here</button>
+     <div class="modall" id="modal">
+        <p>This is a modal.</p>
+        <button class="ok_btn" id="close">OK</button>
+        <button class="ok_btn" id="close_btn">cancel</button>
+     </div>
+
+
+     <script>
+        var items =document.getElementById("items");
+        var menuicon=document.getElementById("menuicon");
+
+        menuicon.onclick=function(){
+           if(items.style.display==="block"){
+            items.style.display="none";
+           }
+           else{
+            items.style.display="block";
+           }
+        }
+        menuicon.onclick = function(){
+
+        if(items.style.display === "flex"){
+            items.style.display = "none";
+        }
+        else{
+            items.style.display = "flex";
+        }
+        }
+          var butn=document.getElementById("butn");
+        var modal=document.getElementById("modal");
+        var close=document.getElementById("close");
+        var close_btn=document.getElementById("close_btn");
+
+        butn.onclick=function(){
+                modal.style.display="block";
+        }
+        close.onclick=function(){
+            modal.style.display="none";
+        }
+         close_btn.onclick=function(){
+            modal.style.display="none";
+        }
+     </script>
+</body>
+</html>
